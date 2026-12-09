@@ -1,5 +1,7 @@
 **Recommended order**
 
+*(Before step 1: basic Python, linear algebra, and calculus. For CS229, brush up on probability too.)*
+
 | Step | Course | What it's for |
 | --- | --- | --- |
 | 1 | [Stanford CS229](https://see.stanford.edu/Course/CS229) **or** [MIT 6.036](https://openlearninglibrary.mit.edu/courses/course-v1:MITx%2B6.036%2B1T2019/about) | Stanford: machine learning theory and derivations; MIT: machine learning fundamentals with exercises and labs |
