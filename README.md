@@ -2,11 +2,11 @@
 
 *(Before step 1: basic Python, linear algebra, and calculus. For CS229, brush up on probability too.)*
 
-| Step | Course | What it's for |
-| --- | --- | --- |
-| 1 | [Stanford CS229](https://see.stanford.edu/Course/CS229) **or** [MIT 6.036](https://openlearninglibrary.mit.edu/courses/course-v1:MITx%2B6.036%2B1T2019/about) | Stanford: machine learning theory and derivations; MIT: machine learning fundamentals with exercises and labs |
-| 2 | [Inria's scikit-learn course](https://inria.github.io/scikit-learn-mooc/) | pipelines, cross-validation, and model tuning |
-| 3 | [fast.ai](https://course.fast.ai/) **or** [Karpathy: Zero to Hero](https://github.com/karpathy/nn-zero-to-hero) | fast.ai: building practical deep learning models; Karpathy: implementing backprop and language models from scratch |
+| Step | Course | What it's for | Est. time |
+| --- | --- | --- | --- |
+| 1 | [Stanford CS229](https://see.stanford.edu/Course/CS229) **or** [MIT 6.036](https://openlearninglibrary.mit.edu/courses/course-v1:MITx%2B6.036%2B1T2019/about) | Stanford: machine learning theory and derivations; MIT: machine learning fundamentals with exercises and labs | Stanford: 90–140 h; MIT: ~156 h |
+| 2 | [Inria's scikit-learn course](https://inria.github.io/scikit-learn-mooc/) | pipelines, cross-validation, and model tuning | ~36 h |
+| 3 | [fast.ai](https://course.fast.ai/) **or** [Karpathy: Zero to Hero](https://github.com/karpathy/nn-zero-to-hero) | fast.ai: building practical deep learning models; Karpathy: implementing backprop and language models from scratch | fast.ai Part 1: 35–60 h; Karpathy: 30–50 h |
 
 **More courses (optional)**
 
