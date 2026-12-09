@@ -1,9 +1,11 @@
 **Recommended order**
 
-1. [ISL with Python](https://www.statlearning.com/) · regression, classification, and regularization. do the Python labs.
-2. [MIT 6.036](https://openlearninglibrary.mit.edu/courses/course-v1:MITx%2B6.036%2B1T2019/about) **or** [Stanford CS229](https://see.stanford.edu/Course/CS229) · MIT for lectures and labs; Stanford for more math. pick one.
-3. [Inria's scikit-learn course](https://inria.github.io/scikit-learn-mooc/) · practice pipelines, cross-validation, and tuning.
-4. [fast.ai](https://course.fast.ai/) **or** [Karpathy: Zero to Hero](https://github.com/karpathy/nn-zero-to-hero) · fast.ai to train models right away; Karpathy to build them from scratch.
+| Step | Course | Focus |
+| --- | --- | --- |
+| 1 | [ISL with Python](https://www.statlearning.com/) | regression and classification; do the labs |
+| 2 | [Stanford CS229](https://see.stanford.edu/Course/CS229) or [MIT 6.036](https://openlearninglibrary.mit.edu/courses/course-v1:MITx%2B6.036%2B1T2019/about) | Stanford for derivations; MIT for structured labs |
+| 3 | [Inria's scikit-learn course](https://inria.github.io/scikit-learn-mooc/) | pipelines, cross-validation, and tuning |
+| 4 | [fast.ai](https://course.fast.ai/) or [Karpathy: Zero to Hero](https://github.com/karpathy/nn-zero-to-hero) | fast.ai to train models; Karpathy to build them from scratch |
 
 **More courses**
 
