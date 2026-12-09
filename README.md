@@ -10,8 +10,6 @@
 
 **More courses (optional)**
 
-*Rough study hours, including practice. Partial estimates note which chapters or exercises they cover.*
-
 **Python and math**
 
 | Course | Do first | What it's for | Est. time |
