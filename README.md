@@ -1,64 +1,64 @@
-**Recommended order**
+**recommended order**
 
-*(Before step 1: basic Python, linear algebra, and calculus. For CS229, brush up on probability too.)*
+*(before step 1: basic python, linear algebra, and calculus. for cs229, brush up on probability too.)*
 
-| Step | Course | What it's for | First pass |
+| step | course | what it's for | first pass |
 | --- | --- | --- | --- |
-| 1 | [Stanford CS229](https://see.stanford.edu/Course/CS229) **or** [MIT 6.036](https://openlearninglibrary.mit.edu/courses/course-v1:MITx%2B6.036%2B1T2019/about) | Stanford: machine learning theory and derivations; MIT: machine learning fundamentals with exercises and labs | 40–65 h (either course) |
-| 2 | [Inria's scikit-learn course](https://inria.github.io/scikit-learn-mooc/) | pipelines, cross-validation, and model tuning | 15–25 h |
-| 3 | [fast.ai](https://course.fast.ai/) **or** [Karpathy: Zero to Hero](https://github.com/karpathy/nn-zero-to-hero) | fast.ai: building practical deep learning models; Karpathy: implementing backprop and language models from scratch | 20–35 h (either course) |
+| 1 | [stanford cs229](https://see.stanford.edu/Course/CS229) **or** [mit 6.036](https://openlearninglibrary.mit.edu/courses/course-v1:MITx%2B6.036%2B1T2019/about) | stanford: machine learning theory and derivations; mit: machine learning fundamentals with exercises and labs | 40–65 h (either course) |
+| 2 | [inria's scikit-learn course](https://inria.github.io/scikit-learn-mooc/) | pipelines, cross-validation, and model tuning | 15–25 h |
+| 3 | [fast.ai](https://course.fast.ai/) **or** [karpathy: zero to hero](https://github.com/karpathy/nn-zero-to-hero) | fast.ai: building practical deep learning models; karpathy: implementing backprop and language models from scratch | 20–35 h (either course) |
 
-**More courses (optional)**
+**more courses (optional)**
 
-**Python and math**
+**python and math**
 
-| Course | Do first | What it's for | First pass |
+| course | do first | what it's for | first pass |
 | --- | --- | --- | --- |
-| [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/) | Basic Python | NumPy and pandas | 4–8 h (NumPy and pandas essentials) |
-| [3Blue1Brown](https://www.3blue1brown.com/lessons/vectors/) | Basic algebra | visual linear algebra | 3–5 h (core videos) |
-| [MIT 18.06](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/) | Algebra and basic calculus | solving linear systems, projections, and least squares | 20–35 h (vector spaces, projections, least squares) |
-| [Harvard Stat 110](https://stat110.hsites.harvard.edu/) | Single-variable calculus | probability | 20–35 h (conditional probability, expectation, distributions) |
-| [Mathematics for Machine Learning](https://mml-book.github.io/) | Basic algebra and calculus | linear algebra, calculus, probability, and optimization | 10–18 h (selected math chapters) |
+| [python data science handbook](https://jakevdp.github.io/PythonDataScienceHandbook/) | basic python | numpy and pandas | 4–8 h (numpy and pandas essentials) |
+| [3blue1brown](https://www.3blue1brown.com/lessons/vectors/) | basic algebra | visual linear algebra | 3–5 h (core videos) |
+| [mit 18.06](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/) | algebra and basic calculus | solving linear systems, projections, and least squares | 20–35 h (vector spaces, projections, least squares) |
+| [harvard stat 110](https://stat110.hsites.harvard.edu/) | single-variable calculus | probability | 20–35 h (conditional probability, expectation, distributions) |
+| [mathematics for machine learning](https://mml-book.github.io/) | basic algebra and calculus | linear algebra, calculus, probability, and optimization | 10–18 h (selected math chapters) |
 
-**Classical ML**
+**classical ml**
 
-| Course | Do first | What it's for | First pass |
+| course | do first | what it's for | first pass |
 | --- | --- | --- | --- |
-| [Google ML Crash Course](https://developers.google.com/machine-learning/crash-course/) | Python, NumPy, and basic algebra | regression, classification, and model evaluation | 8–12 h (core modules) |
-| [ISL with Python](https://www.statlearning.com/) | Basic Python and statistics | reference and Python labs for regression, classification, and resampling | 8–12 h (regression, classification, and resampling labs) |
-| [Berkeley CS 189](https://eecs189.org/fa26/) | Linear algebra, probability, calculus, and Python | the math behind regression, classification, and clustering | 35–55 h (core lectures and selected problems) |
+| [google ml crash course](https://developers.google.com/machine-learning/crash-course/) | python, numpy, and basic algebra | regression, classification, and model evaluation | 8–12 h (core modules) |
+| [isl with python](https://www.statlearning.com/) | basic python and statistics | reference and python labs for regression, classification, and resampling | 8–12 h (regression, classification, and resampling labs) |
+| [berkeley cs 189](https://eecs189.org/fa26/) | linear algebra, probability, calculus, and python | the math behind regression, classification, and clustering | 35–55 h (core lectures and selected problems) |
 
-**Time series**
+**time series**
 
-| Course | Do first | What it's for | First pass |
+| course | do first | what it's for | first pass |
 | --- | --- | --- | --- |
-| [Forecasting: Principles and Practice](https://otexts.com/fpppy/) | Python and introductory statistics | time series in Python | 10–18 h (baselines and forecast validation) |
+| [forecasting: principles and practice](https://otexts.com/fpppy/) | python and introductory statistics | time series in python | 10–18 h (baselines and forecast validation) |
 
-**Deep learning and vision**
+**deep learning and vision**
 
-| Course | Do first | What it's for | First pass |
+| course | do first | what it's for | first pass |
 | --- | --- | --- | --- |
-| [PyTorch Basics](https://docs.pytorch.org/tutorials/beginner/basics/intro.html) | Python and basic ML | training loops | 3–5 h (tensors, data loaders, training loop) |
-| [MIT 6.S191](https://introtodeeplearning.com/) | Python, linear algebra, and gradients | neural networks, vision, and generative models | 8–14 h (core lectures and one lab) |
-| [Dive into Deep Learning](https://en.d2l.ai/) | Python, linear algebra, and calculus | deep learning theory with runnable examples | 12–22 h (MLPs, training, and attention) |
-| [Stanford CS231n](https://cs231n.stanford.edu/) | Python and neural network basics | computer vision | 30–45 h (core lectures and one assignment) |
+| [pytorch basics](https://docs.pytorch.org/tutorials/beginner/basics/intro.html) | python and basic ml | training loops | 3–5 h (tensors, data loaders, training loop) |
+| [mit 6.s191](https://introtodeeplearning.com/) | python, linear algebra, and gradients | neural networks, vision, and generative models | 8–14 h (core lectures and one lab) |
+| [dive into deep learning](https://en.d2l.ai/) | python, linear algebra, and calculus | deep learning theory with runnable examples | 12–22 h (mlps, training, and attention) |
+| [stanford cs231n](https://cs231n.stanford.edu/) | python and neural network basics | computer vision | 30–45 h (core lectures and one assignment) |
 
-**NLP and language models**
+**nlp and language models**
 
-| Course | Do first | What it's for | First pass |
+| course | do first | what it's for | first pass |
 | --- | --- | --- | --- |
-| [Stanford CS224N](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1246/index.html) | Python, probability, linear algebra, and basic ML | neural NLP, attention, and transformers | 30–45 h (core lectures and one assignment) |
-| [Hugging Face LLM Course](https://huggingface.co/learn/llm-course/chapter1/1) | Python and a first deep learning course | using pretrained models | 12–20 h (chapters 1–4, selected exercises) |
-| [Stanford CS336](https://cs336.stanford.edu/) | PyTorch, transformers, and basic systems concepts | building and training them | 35–55 h (early lectures and one assignment) |
+| [stanford cs224n](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1246/index.html) | python, probability, linear algebra, and basic ml | neural nlp, attention, and transformers | 30–45 h (core lectures and one assignment) |
+| [hugging face llm course](https://huggingface.co/learn/llm-course/chapter1/1) | python and a first deep learning course | using pretrained models | 12–20 h (chapters 1–4, selected exercises) |
+| [stanford cs336](https://cs336.stanford.edu/) | pytorch, transformers, and basic systems concepts | building and training them | 35–55 h (early lectures and one assignment) |
 
-**Reinforcement learning**
+**reinforcement learning**
 
-| Course | Do first | What it's for | First pass |
+| course | do first | what it's for | first pass |
 | --- | --- | --- | --- |
-| [Spinning Up](https://spinningup.openai.com/en/latest/) | Python, probability, and neural network basics | reinforcement learning | 8–15 h (RL basics and one exercise) |
+| [spinning up](https://spinningup.openai.com/en/latest/) | python, probability, and neural network basics | reinforcement learning | 8–15 h (rl basics and one exercise) |
 
-**Deployment**
+**deployment**
 
-| Course | Do first | What it's for | First pass |
+| course | do first | what it's for | first pass |
 | --- | --- | --- | --- |
-| [Full Stack Deep Learning](https://fullstackdeeplearning.com/course/2022/) | Train and evaluate a model first | deployment and monitoring | 12–20 h (core lectures and one lab) |
+| [full stack deep learning](https://fullstackdeeplearning.com/course/2022/) | train and evaluate a model first | deployment and monitoring | 12–20 h (core lectures and one lab) |
